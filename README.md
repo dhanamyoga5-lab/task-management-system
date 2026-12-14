@@ -4,6 +4,12 @@
 ## Project Overview
 The Task Management System is a REST API built using Node.js, Express.js, and MongoDB. It helps users create, view, update, delete, search, filter, and manage tasks.
 
+## Live Deployment
+
+The Task Management System API is deployed on Render.
+
+**Live API URL:** https://task-management-system-6eee.onrender.com
+
 ## Technologies Used
 - Node.js
 - Express.js
@@ -38,26 +44,36 @@ Each task contains:
 
 1. Clone the repository:
 
+   ```bash
    git clone https://github.com/dhanamyoga5-lab/task-management-system.git
+   ```
 
 2. Open the project folder:
 
+   ```bash
    cd task-management-system
+   ```
 
 3. Install dependencies:
 
+   ```bash
    npm install
+   ```
 
 4. Create a `.env` file in the root folder.
 
 5. Add your environment variables:
 
+   ```env
    PORT=5000
    MONGO_URI=your_mongodb_connection_string
+   ```
 
 6. Start the server:
 
+   ```bash
    node server.js
+   ```
 
 ## API Endpoints
 
@@ -86,10 +102,14 @@ MongoDB Atlas is used to store task information.
 ## Testing
 All API endpoints are tested using Postman.
 
+The Postman collection is included in the repository.
+
+API testing screenshots are available in the `screenshots` folder.
+
 ## Security
 - Environment variables are stored in `.env`.
 - `.env` and `node_modules` are excluded using `.gitignore`.
+- Database credentials are not shared in the GitHub repository.
 
 ## Learning Outcome
-This project helped me understand REST API development, CRUD operations, MongoDB database integration, API testing, input validation, and error handling.
-
+This project helped me understand REST API development, CRUD operations, MongoDB database integration, API testing, input validation, deployment, and error handling.
